@@ -17,6 +17,7 @@ When setting up your own streaming application with Agora, a few technical steps
 - Automatically fetch token if provided token server base URL
 
 ## See more:
-- [Installation]()
-- [Setup]()
-- [Examples]()
+- [Installation](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Installation)
+- [Setup](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Setup)
+- [Examples](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Examples)
+- [Guide](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/iOS-macOS-Agora-UIKit-Guide)
