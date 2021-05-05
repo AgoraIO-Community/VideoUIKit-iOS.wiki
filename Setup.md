@@ -11,4 +11,7 @@ target 'Agora-UIKit-Project' do
 end
 ```
 
-Run `pod init`, and open the .xcworkspace file to get started.
+And then install the pods using `pod install --repo-update`
+
+If any of these steps are unclear, look at ["Using Cocoapods" on cocoapods.org](https://guides.cocoapods.org/using/using-cocoapods.html).
+The installation will change slightly once this pod is out of pre-release.
