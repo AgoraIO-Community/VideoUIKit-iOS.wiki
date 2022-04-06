@@ -52,8 +52,6 @@ Go to File > Swift Packages > Add Package Dependency, and paste in this link:
 
 If you are using the developer preview, add `4.0.0-preview` in the version box there, otherwise use a version from `1.0.0` up to `2.0.0`.
 
----
-
 If you have issues installing the Swift Package:
 
 In Xcode's File menu, select 'Swift Packages' and then 'Reset Package Caches'.
