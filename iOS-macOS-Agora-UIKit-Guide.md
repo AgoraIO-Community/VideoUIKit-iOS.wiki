@@ -41,7 +41,7 @@ When setting up your own streaming application with Agora, a few technical steps
 
 ## Setup <a name="setup"></a>
 Agora iOS macOS UIKit supports both Swift PM and CocoaPods dependency managers.
-
+---
 ### Swift Package Manager (Recommended, iOS Only)
 
 Add the URL of this repository to your Xcode 11+ Project.
@@ -55,7 +55,7 @@ If you are using the developer preview, add `4.0.0-preview` in the version box t
 If you have issues installing the Swift Package:
 
 In Xcode's File menu, select 'Swift Packages' and then 'Reset Package Caches'.
-
+---
 ### CocoaPods
 
 Create an iOS or macOS project in Xcode, and then install the CocoaPod [AgoraUIKit_iOS](https://cocoapods.org/pods/AgoraUIKit_iOS) or [AgoraUIKit_macOS](https://cocoapods.org/pods/AgoraUIKit_macOS). Your Podfile should look like this:
