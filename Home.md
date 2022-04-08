@@ -4,8 +4,15 @@ When setting up your own streaming application with Agora, a few technical steps
 
 ![img](https://cdn-images-1.medium.com/max/800/1*KubR_dScKgK33lz1PNakvA.jpeg)
 
+## Contents
 
-## Features Include:
+- [Installation](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Installation)
+- [Examples](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Examples)
+- [Error Handling and Troubleshooting](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Error-Handling-and-Troubleshooting)
+- [Documentation](https://agoraio-community.github.io/iOS-UIKit)
+- [Full Agora UIKit Guide](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Full-Agora-UIKit-Guide)
+
+## Core Features
 
 - Automatically layout all video streams
 - Multiple layouts, including floating, grid, collection (which displays only the scrolling collection of streams), and custom (example of custom below)
@@ -15,8 +22,4 @@ When setting up your own streaming application with Agora, a few technical steps
 - Icon for signalling the local or remote streamer’s microphone is disabled
 - Automatically subscribing to high- or low-quality video streams, depending on the size of views
 - Automatically fetch token if provided token server base URL
-
-## See more:
-- [Setup](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Setup)
-- [Examples](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/Examples)
-- [Guide](https://github.com/AgoraIO-Community/iOS-UIKit/wiki/iOS-macOS-Agora-UIKit-Guide)
+- Mute/Unmute requests
