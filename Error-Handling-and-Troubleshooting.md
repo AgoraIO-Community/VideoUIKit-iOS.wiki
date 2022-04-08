@@ -15,6 +15,15 @@ All other errors will be printed to the console in the format: `[AgoraVideoViewe
 
 The LOG_LEVEL value will be one of "ERROR", "WARNING", "DEBUG" or "INFO". By default, only "WARNING" and "ERROR" values will appear; this can be changed by setting the static property `AgoraVideoViewer.printLevel` to an alternative enum value.
 
+Here are some errors that you may see in Xcode's console:
+
+| Error Message | Description |
+| :------------ | :---------- |
+| `[AgoraVideoViewer ERROR]: Could not enable video` | This can occur for a few reasons, including a bad appID being supplied. Check the [Agora Console](console.agora.io) that your appId, and token (if needed) are correct. |
+| `[AgoraVideoViewer ERROR]: Could not present popup` | If you don't provide a delegate for AgoraVideoViewer, or your delegate is not a `UIViewController`, the SDK cannot show popups such as ones used to request others mute/unmute devices. You will need to supply your own presentAlert method in this case.<br />Check out [AgoraVideoViewerDelegate.presentAlert](https://agoraio-community.github.io/iOS-UIKit/documentation/agorauikit_ios/agoravideoviewerdelegate/presentalert(alert:animated:)-7xmgq) to see more about this method. |
+| `[AgoraVideoViewer ERROR]: Could not fetch token from server: ERROR_VAL` | This means the fetching of a token failed. The ERROR_VAL will be one of the [AgoraVideoViewer.TokenError](https://agoraio-community.github.io/iOS-UIKit/documentation/agorauikit_ios/agoravideoviewer/tokenerror) values mentioned above. |
+
+
 # Common Issues
 
 ## Importing the Library
