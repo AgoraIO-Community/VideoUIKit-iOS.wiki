@@ -1,8 +1,8 @@
 This page describes how to install Agora UIKit into your Xcode project. There are two main ways to install this library: Swift Package Manager and CococaPods.
 
-## Swift Package Manager (SwiftPM/SPM)
+# Swift Package Manager
 
-Adding a package with SwiftPM is incredibly easy; everything you need is already integrated with Xcode.
+Adding a package with Swift Package Manager is incredibly easy; everything you need is already integrated with Xcode.
 
 To add dependencies, open your project in Xcode and do the following:
 
@@ -22,7 +22,7 @@ Check out Apple’s doc showing how to add Swift packages to your project:
 
 https://developer.apple.com/documentation/swift_packages/adding_package_dependencies_to_your_app
 
-## CocoaPods
+# CocoaPods
 
 First you will need to install CocoaPods on your machine. CocoaPods has their own guides for installation:
 
