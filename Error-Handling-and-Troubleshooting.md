@@ -19,9 +19,22 @@ The LOG_LEVEL value will be one of "ERROR", "WARNING", "DEBUG" or "INFO". By def
 
 ## Importing the Library
 
-Since version `1.8.0` Agora UIKit is now made up of more than one library. This means that you can now just use parts of Agora UIKit, this reduces your app size but also means there's an extra click when installing the library.
+Since version `1.8.0` Agora UIKit underwent a few changes, and is now made up of more than one library. Part of this means that you can now just use parts of Agora UIKit, including a wrapper for the RTM library from Agora; this wrapper is called AgoraRtcControl. this reduces your app size but also means there's an extra click when installing the library.
 
-Make sure both of these checkmarks are selected before proceeding to the next step.
+### Import Name
+
+When importing the library from version 1.8.0 and above, use the new module name `AgoraUIKit` as so:
+
+```swift
+import AgoraUIKit
+```
+
+When using a version earlier than 1.8.0, use `import AgoraUIKit_iOS`.
+
+
+### App Target Is Missing Libraries
+
+Make sure both of these checkmarks are selected before proceeding to the next step when adding the import via Swift Package Manager.
 
 <img width="512" alt="agora-uikit-dependencies" src="https://user-images.githubusercontent.com/5754073/162416294-8bdff204-f649-4414-bbd0-423e7c9cd661.png">
 
@@ -34,4 +47,10 @@ Head to your App's target, Build Phases, and add the two libraries (AgoraUIKit a
 
 ## App Crashing
 
-If your app is crashing, the most common issue when making a video calling application is that the privacy settings have not yet been added to your Info.plist.
+If your app is crashing, the most common issue when making a video calling application is that the privacy settings have not yet been added to your Info.plist. You may see a log in Xcode similar to this:
+
+```
+2022-04-08 13:50:15.936744+0200 Agora_UIKit-Example[11574:880873] [access] This app has crashed because it attempted to access privacy-sensitive data without a usage description.  The app's Info.plist must contain an NSCameraUsageDescription key with a string value explaining to the user how the app uses this data.
+```
+
+For information on how to fix this, follow [this guide from Apple](https://developer.apple.com/documentation/avfoundation/cameras_and_media_capture/requesting_authorization_for_media_capture_on_ios).
