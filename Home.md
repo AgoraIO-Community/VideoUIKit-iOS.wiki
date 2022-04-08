@@ -2,7 +2,7 @@
 
 When setting up your own streaming application with Agora, a few technical steps might slow you down. Now with Agora UIKit for iOS and macOS you can create an application as easily as placing a UIView, NSView or SwiftUI View.
 
-![img](https://cdn-images-1.medium.com/max/800/1*KubR_dScKgK33lz1PNakvA.jpeg)
+![Banner Image for Agora UIKit](https://github.com/AgoraIO-Community/iOS-UIKit/raw/main/media/agora-uikit-banner.png)
 
 ## Contents
 
