@@ -1,45 +1,29 @@
-# Initialising
+> The following examples are valid from version `1.8.0` of Agora UIKit. For previous versions, append `import AgoraUIKit` with `_iOS` or `_macOS`, depending on your platform.
 
-These three examples show a full ViewController that creates an instance of AgoraVideoViewer, and connects to a channel named "test".
+# Minimal Examples
+
+These three examples show how to create an instance of AgoraVideoViewer (or AgoraViewer in SwiftUI), the standard view from Agora UIKit, which contains the local video feed as well as all incoming streams.
 
 ## UIKit
 
 ```swift
-import UIKit
-import AgoraUIKit_iOS
-class ViewController: UIViewController {
-  var agoraView: AgoraVideoViewer!
-  override func viewDidLoad() {
-    super.viewDidLoad()
-    self.agoraView = AgoraVideoViewer(
-      connectionData: AgoraConnectionData(
-        appId: <#Agora App ID#>,
-        appToken: <#Agora Token or nil#>
-      )
-    )
-    // frame the view
-    self.view.addSubview(agoraView)
-    agoraView.frame = self.view.bounds
-    agoraView.autoresizingMask = [.flexibleWidth, .flexibleHeight]
-    // Set the layout style (default .grid)
-    agoraView.style = .grid // or .floating
-    // join the channel "test"
-    agoraView.join(channel: "test", as: .broadcaster)
-  }
-}
+self.agoraView = AgoraVideoViewer(
+  connectionData: AgoraConnectionData(
+    appId: <#Agora App ID#>,
+    rtcToken: <#Agora Token or nil#>
+  )
+)
 ```
 
 ## SwiftUI
 
 ```swift
-import SwiftUI
-import AgoraUIKit_iOS
 struct ContentView: View {
-  @State private var connectedToChannel = false
   var agview: AgoraViewer {
     let agoraView = AgoraViewer(
       connectionData: AgoraConnectionData(
-        appId: <#Agora App ID#>
+        appId: <#Agora App ID#>,
+        rtcToken: <#Agora Token or nil#>
       ),
       style: .floating
     )
@@ -51,36 +35,49 @@ struct ContentView: View {
 }
 ```
 
-## AppKit
+## AppKit (macOS)
 
 ```swift
-import Cocoa
-import AgoraUIKit_macOS
-class ViewController: NSViewController {
+self.agoraView = AgoraVideoViewer(
+  connectionData: AgoraConnectionData(
+    appId: <#Agora App ID#>,
+    rtcToken: <#Agora Token or nil#>
+  )
+)
+```
+
+# Smallest Functional Example
+
+This example also sets up the delegate, frame the view to fill the screen, and connect to a channel. This is the minimum requirement to get all the features, including mute/unmute requests.
+
+```swift
+import UIKit
+import AgoraUIKit
+
+class ViewController: UIViewController, AgoraVideoViewerDelegate {
   var agoraView: AgoraVideoViewer!
   override func viewDidLoad() {
     super.viewDidLoad()
     self.agoraView = AgoraVideoViewer(
       connectionData: AgoraConnectionData(
-        appId: <#Agora App ID#>
-      ),
-      style: .floating,
+        appId: <#Agora App ID#>,
+        rtcToken: <#Agora Token or nil#>
+      ), delegate: self
     )
-    // Method provided with the library to fill
-    // a UIView or NSView with the AgoraVideoViewer
+    // frame the view
     agoraView.fills(view: self.view)
     // join the channel "test"
-    agoraView.join(channel: "test", with: <#Agora Token#>, as: .broadcaster)
-    // Optionally the application window to a specific size
-    self.view.setFrameSize(NSSize(width: 1440, height: 790))
+    agoraView.join(channel: "test", as: .broadcaster)
   }
 }
 ```
 
+For macOS, you would just need to replace `import UIKit` with `import AppKit`, and `UIViewController` with `NSViewController`.
+
 # Setting custom properties
 
 The way to assign any of the properties is the same across iOS and macOS.
-This is an example of a few properties being assigned, and then applied to Agora
+This is an example of a few properties being assigned, and then applied to AgoraVideoViewer.
 
 ```swift
 var agSettings = AgoraSettings()
@@ -95,7 +92,8 @@ agSettings.lowBitrateParam = """
 
 let agoraView = AgoraVideoViewer(
   connectionData: AgoraConnectionData(
-    appId: <#Agora App ID#>
+    appId: <#Agora App ID#>,
+    rtcToken: <#Agora Token or nil#>
   ),
   agoraSettings: agSettings
 )
