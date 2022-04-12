@@ -98,3 +98,7 @@ let agoraView = AgoraVideoViewer(
   agoraSettings: agSettings
 )
 ```
+
+# Accessing More Agora Properties
+
+If you want access to more properties found in [Agora's full API Reference](https://docs.agora.io/en/Interactive%20Broadcast/API%20Reference/oc/docs/headers/Agora-Objective-C-API-Overview.html), you can do so by importing `AgoraRtcKit`, and accessing the engine via [`AgoraVideoViewer.agkit`](https://agoraio-community.github.io/iOS-UIKit/documentation/agorauikit_ios/agoravideoviewer/agkit).
