@@ -16,7 +16,16 @@ Xcode will fetch the code for the specified release straight from GitHub, and an
   <img width="960px" src="https://user-images.githubusercontent.com/5754073/162401163-b6440ac4-5050-4fb2-a814-bfcfd45f957b.gif" />
 <p/>
 
-You can now import AgoraUIKit_iOS to your project and create your Agora application!
+> If installing v1.8.0 or above, be sure both of these checkmarks are selected before proceeding to the next step.
+>
+> <img width="512" alt="agora-uikit-dependencies" src="https://user-images.githubusercontent.com/5754073/162416294-8bdff204-f649-4414-bbd0-423e7c9cd661.png">
+>
+> Alternatively, if you have already included the package and are still seeing an issue with missing imports:
+> Head to your App's target, Build Phases, and add the two libraries (AgoraUIKit and AgoraRtmControl) to "Link Binary With Libraries".
+>
+> <img width="512" alt="agora-uikit-link-libraries" src="https://user-images.githubusercontent.com/5754073/162416911-5cb1ebb6-8e9a-4b37-98d4-780c8568866e.png">
+
+You can now import AgoraUIKit to your project and create your Agora application!
 
 Check out Apple’s doc showing how to add Swift packages to your project:
 
