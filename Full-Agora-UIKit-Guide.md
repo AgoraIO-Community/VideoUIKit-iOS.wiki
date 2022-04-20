@@ -80,7 +80,7 @@ Adding an AgoraVideoViewer to your ViewController should look like this:
 
 ```swift
 import UIKit
-import AgoraUIKit_iOS
+import AgoraUIKit
 class ViewController: UIViewController {
   var agoraView: AgoraVideoViewer!
   override func viewDidLoad() {
@@ -112,7 +112,7 @@ If you opt to make a SwiftUI app, adding an AgoraViewer to your view looks like 
 
 ```swift
 import SwiftUI
-import AgoraUIKit_iOS
+import AgoraUIKit
 struct ContentView: View {
   @State private var connectedToChannel = false
   var agview: AgoraViewer {
@@ -141,7 +141,7 @@ The macOS app setup is very similar to the first example found above. A minimal 
 
 ```swift
 import Cocoa
-import AgoraUIKit_macOS
+import AgoraUIKit
 class ViewController: NSViewController {
   var agoraView: AgoraVideoViewer!
   override func viewDidLoad() {
