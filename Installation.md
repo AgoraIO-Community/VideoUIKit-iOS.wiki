@@ -7,8 +7,9 @@ Adding a package with Swift Package Manager is incredibly easy; everything you n
 To add dependencies, open your project in Xcode and do the following:
 
 - Select File > Swift Packages > Add Package Dependency.
-- Enter the GitHub URL for the package: https://github.com/AgoraIO-Community/iOS-UIKit.git
-- Choose the package version (1.7.0 at the time of writing this)
+- Enter the GitHub URL for the package: https://github.com/AgoraIO-Community/VideoUIKit-iOS.git
+  - Or for macOS: https://github.com/AgoraIO-Community/VideoUIKit-macOS.git
+- Choose the package version (4.0.0 at the time of writing this)
 
 Xcode will fetch the code for the specified release straight from GitHub, and any attached xcframeworks, which may take a couple of minutes.
 
